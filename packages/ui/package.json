@@ -29,7 +29,7 @@
     "radix-ui": "1.8.1"
   },
   "devDependencies": {
-    "@storybook/addon-a11y": "10.6.9",
+    "@storybook/addon-a11y": "11.0.2",
     "@storybook/react-vite": "10.6.9",
     "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
