@@ -25,10 +25,10 @@
     "db:seed": "cd apps/api && go run ./cmd/seed"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
-    "@playwright/test": "1.65.1",
-    "@types/node": "26.6.11",
-    "turbo": "2.11.13",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "turbo": "2.11.17",
     "typescript": "5.9.3",
     "vitest": "5.1.2"
   }
