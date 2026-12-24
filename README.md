@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Archived.** This is the former buildwith.uz community platform. It is no longer maintained, and
+> [buildwith.uz](https://buildwith.uz) now runs a different product. The code stays public for reference under the AGPL-3.0 license.
+
 <div align="center">
 
 <picture>
