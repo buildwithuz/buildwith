@@ -9,16 +9,16 @@ Caddy :80/:443 ─┬─ /media/*  → files in data/media (read-only)
 api, worker, bot (only with Telegram) ──► db (Postgres 17, not published)
 ```
 
-| File                     | Purpose                                                                      |
-| ------------------------ | ---------------------------------------------------------------------------- |
-| `compose.prod.yml`       | the stack: db, migrate (one-shot), api, worker, bot, web, caddy              |
-| `Caddyfile`              | TLS via Let's Encrypt; the routes, headers and CSP are in `site.caddy`        |
-| `site.caddy`             | security headers and CSP, routing, compression, upload limit                 |
+| File                                     | Purpose                                                                              |
+| ---------------------------------------- | ------------------------------------------------------------------------------------ |
+| `compose.prod.yml`                       | the stack: db, migrate (one-shot), api, worker, bot, web, caddy                      |
+| `Caddyfile`                              | TLS via Let's Encrypt; the routes, headers and CSP are in `site.caddy`               |
+| `site.caddy`                             | security headers and CSP, routing, compression, upload limit                         |
 | `Caddyfile.shared`, `compose.shared.yml` | the same behind another reverse proxy ([below](#shared-server-behind-another-proxy)) |
-| `deploy.sh`              | build → back up → migrate → restart → health check → roll back on failure    |
-| `backup.sh`              | `pg_dump` + media archive into `backups/`, retention, optional offsite rsync |
-| `restore.md`             | how to restore a backup                                                      |
-| `env.production.example` | every production setting                                                     |
+| `deploy.sh`                              | build → back up → migrate → restart → health check → roll back on failure            |
+| `backup.sh`                              | `pg_dump` + media archive into `backups/`, retention, optional offsite rsync         |
+| `restore.md`                             | how to restore a backup                                                              |
+| `env.production.example`                 | every production setting                                                             |
 
 On the server everything lives in `/srv/buildwith`, a git checkout of this repo:
 
